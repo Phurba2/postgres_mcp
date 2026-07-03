@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "electromart-analytics": {
+      "command": "/home/furba/postgres-mcp/.venv/bin/python",
+      "args": [
+        "/home/furba/postgres-mcp/server.py"
+      ]
+    }
+  }
+}
