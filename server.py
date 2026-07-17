@@ -15,10 +15,6 @@ def get_db_connection():
 
 @mcp.tool()
 def list_ecom_tables() -> str:
-    """
-    List all tables in the electromart database. 
-    Use this first to understand what business data (catalog, orders, billing, shops) is available.
-    """
     try:
         with get_db_connection() as conn:
             with conn.cursor() as cur:
